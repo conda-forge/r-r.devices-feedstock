@@ -3,7 +3,7 @@
 
 package:
   name: r-r.devices
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: afbaec9e047e458c1a2f24a52be285d681259f478faf4fad598318c5b6170b9a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
